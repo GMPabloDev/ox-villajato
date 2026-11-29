@@ -1,6 +1,6 @@
 # SPEC 21 — Compartir propiedad
 
-> **Estado:** Aprobada
+> **Estado:** Implementada
 > **Depende de:** SPEC 01
 > **Fecha:** 2026-11-18
 > **Objetivo:** Permitir que cualquier visitante comparta la ficha pública de una propiedad por correo, WhatsApp, Facebook, X o mediante un enlace.
